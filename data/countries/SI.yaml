@@ -24,12 +24,7 @@ holidays:
       03-08:
         _name: 03-08
         type: observance
-      04-23:
-        name:
-          sl: Jurjevanje
-          en: St. George's Day
-          sv: Sankt Georgsdagen
-        type: observance
+      04-23: false
       easter -49:
         name:
           sl: Pust
@@ -44,7 +39,7 @@ holidays:
         name:
           sl: Dan upora proti okupatorju
           en: Day of Uprising Against Occupation
-          sv: Dagen för motstånd mot ockupanten
+          sv: Motståndsdagen mot ockupationen
       05-01:
         _name: 05-01
         name:
@@ -108,21 +103,14 @@ holidays:
         name:
           sl: Dan spomina na mrtve
           en: Day of Remembrance for the Dead
-          sv: Nationella dagen för åminnelse av döda
+          sv: Dagen till minne av de döda
       11-11:
         name:
           sl: Martinovanje
           en: St. Martin's Day
-          sv: Mårtensafton
+          sv: Mårtensdagen
         type: observance
-      11-23:
-        name:
-          sl: Dan Rudolfa Maistra
-          en: Rudolf Maister Day
-          sv: Rudolf Maisters dag
-        type: observance
-        active:
-          - from: 2015
+      11-23: false
       12-06:
         name:
           sl: Miklavž

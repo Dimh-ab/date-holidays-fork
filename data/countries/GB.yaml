@@ -101,12 +101,12 @@ holidays:
           04-23:
             name:
               en: "St George's Day"
-              sv: St George's Day
+              sv: "Englands nationaldag: St George's Day"
             type: observance
           1st monday before 09-01:
             name:
               en: Summer bank holiday
-              sv: Sommarlovets helgdag
+              sv: Summer bank holiday
         # regions:
         # BAS:
         #   name: Bath and North East Somerset
@@ -431,24 +431,13 @@ holidays:
             name:
               en: "St Patrick's Day"
               sv: Saint Patrick’s Day
-          07-12:
-            name:
-              en: "Battle of the Boyne, Orangemen’s Day"
-              sv: Slaget vid Boyne, Orangemännens dag
-          substitutes 07-12 if saturday then next monday:
-            substitute: true
-            name:
-              en: Battle of the Boyne
-              sv: Slaget vid Boyne
-          substitutes 07-12 if sunday then next monday:
-            substitute: true
-            name:
-              en: Battle of the Boyne
-              sv: Slaget vid Boyne
+          07-12: false
+          substitutes 07-12 if saturday then next monday: false
+          substitutes 07-12 if sunday then next monday: false
           1st monday before 09-01:
             name:
               en: Summer bank holiday
-              sv: Sommarlovets helgdag
+              sv: Summer bank holiday
         # regions:
         # ABC:
         #   name: 'Armagh, Banbridge and Craigavon'
@@ -487,26 +476,18 @@ holidays:
             name:
               en: January 2nd
               sv: 2 januari
-          substitutes 01-02 if saturday then next monday:
-            substitute: true
-            name:
-              en: January 2nd
-              sv: 2 januari
-          substitutes 01-02 if sunday then next monday:
-            substitute: true
-            name:
-              en: January 2nd
-              sv: 2 januari
+          substitutes 01-02 if saturday then next monday: false
+          substitutes 01-02 if sunday then next monday: false
           easter 1:
             _name: easter 1
           1st monday in August:
             name:
               en: Summer bank holiday
-              sv: Sommarlovets helgdag
+              sv: Summer bank holiday
           11-30:
             name:
               en: St Andrew’s Day
-              sv: St Andrew´s Day
+              sv: "Skottlands nationaldag: St Andrew's Day"
         # regions:
         # ABD:
         #   name: Aberdeenshire
@@ -579,12 +560,12 @@ holidays:
           03-01:
             name:
               en: "St David's Day"
-              sv: St David´s Day
+              sv: "Wales nationaldag: St David's Day"
             type: observance
           1st monday before 09-01:
             name:
               en: Summer bank holiday
-              sv: Sommarlovets helgdag
+              sv: Summer bank holiday
         regions: {}
         # AGY:
         #   name: Anglesey

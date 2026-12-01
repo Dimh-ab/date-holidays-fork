@@ -1,5 +1,7 @@
 holidays:
   # @attrib https://en.wikipedia.org/wiki/Culture_of_Sri_Lanka#List_of_holidays
+  # @source https://documents.gov.lk/view/extra-gazettes/2025/5/2438-22_E.pdf
+  # @source https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2026
   LK:
     names:
       si: "ශ්‍රී ලංකාව"
@@ -17,6 +19,12 @@ holidays:
         name:
           en: "Duruthu Full Moon Poya Day"
           sv: "Duruthu Full Moon Poya Day"
+        disable:
+          - "2026-01-13"
+          - "2027-01-13"
+        enable:
+          - "2026-01-03"
+          - "2027-01-22"
       01-14:
         name:
           en: "Pongal (festival)"
@@ -29,6 +37,12 @@ holidays:
         name:
           en: "Navam Full Moon Poya Day"
           sv: "Magha Puja"
+        disable:
+          - "2026-02-12"
+          - "2027-02-12"
+        enable:
+          - "2026-02-01"
+          - "2027-02-20"
       02-26:
         name:
           en: "Maha Shivaratri"
@@ -37,10 +51,22 @@ holidays:
         name:
           en: "Medin Full Moon Poya Day"
           sv: "Medin Full Moon Poya Day"
+        disable:
+          - "2026-03-13"
+          - "2027-03-13"
+        enable:
+          - "2026-03-02"
+          - "2027-03-22"
       04-12:
         name:
           en: "Bak Full Moon Poya Day"
           sv: "Bak Full Moon Poya Day"
+        disable:
+          - "2026-04-12"
+          - "2027-04-12"
+        enable:
+          - "2026-04-01"
+          - "2027-04-20"
       04-13:
         name:
           en: "Day prior to Sinhala & Tamil New Year"
@@ -55,42 +81,100 @@ holidays:
         _name: 05-01
       05-12:
         _name: Vesak
+        disable:
+          - "2026-05-12"
+          - "2027-05-12"
+        enable:
+          - "2026-05-01"
+          - "2027-05-19"
       05-13:
         name:
           en: "Day following Vesak Full Moon Poya Day"
           sv: "Day following Vesak Full Moon Poya Day"
+        disable:
+          - "2026-05-13"
+          - "2027-05-13"
+        enable:
+          - "2026-05-02"
+          - "2027-05-20"
+      "2026-05-30":
+        name:
+          en: "Adhi Poson Full Moon Poya Day"
+          sv: "Adhi Poson Full Moon Poya Day"
       06-10:
         name:
           en: "Poson Full Moon Poya Day"
           sv: "Poson Full Moon Poya Day"
+        disable:
+          - "2026-06-10"
+          - "2027-06-10"
+        enable:
+          - "2026-06-29"
+          - "2027-06-18"
       07-10:
         name:
           en: "Esala Full Moon Poya Day"
-          sv: "Asalha Puja"
+          sv: "Esala Poya"
+        disable:
+          - "2026-07-10"
+          - "2027-07-10"
+        enable:
+          - "2026-07-29"
+          - "2027-07-18"
       08-08:
         name:
           en: "Nikini Full Moon Poya Day"
           sv: "Nikini Full Moon Poya Day"
+        disable:
+          - "2026-08-08"
+          - "2027-08-08"
+        enable:
+          - "2026-08-27"
+          - "2027-08-16"
       09-05:
         _name: 12 Rabi al-awwal
       09-07:
         name:
           en: "Binara Full Moon Poya Day"
           sv: "Binara Full Moon Poya Day"
+        disable:
+          - "2026-09-07"
+          - "2027-09-07"
+        enable:
+          - "2026-09-26"
+          - "2027-09-15"
       10-06:
         name:
           en: "Vap Full Moon Poya Day"
           sv: "Vap Full Moon Poya Day"
+        disable:
+          - "2026-10-06"
+          - "2027-10-06"
+        enable:
+          - "2026-10-25"
+          - "2027-10-15"
       10-20:
         _name: Deepavali
       11-05:
         name:
           en: "Il Full Moon Poya Day"
           sv: "Il Full Moon Poya Day"
+        disable:
+          - "2026-11-05"
+          - "2027-11-05"
+        enable:
+          - "2026-11-24"
+          - "2027-11-13"
       12-04:
         name:
           en: "Unduvap Full Moon Poya Day"
           sv: "Unduvap Full Moon Poya Day"
+        disable:
+          - "2026-12-04"
+          - "2027-12-04"
+        enable:
+          - "2026-12-23"
+          - "2027-12-13"
       12-25:
         _name: 12-25
       "1 Shawwal P3D":

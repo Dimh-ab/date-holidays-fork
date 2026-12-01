@@ -62,6 +62,8 @@ holidays:
         _name: easter 1
       04-01:
         _name: 04-01
+        name:
+          sv: Aprilskämt/Aprilsnarr
         type: observance
       05-01:
         _name: 05-01

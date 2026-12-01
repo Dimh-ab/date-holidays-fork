@@ -22,9 +22,15 @@ holidays:
         name:
           ar: استقلال الصومال البريطاني
           en: Independence of British Somaliland
-          sv: Staten Somaliland
+          sv: Självständighetsdagen
       07-01:
         _name: Independence Day
+        name:
+          sv: Nationaldag
+      1 Muharram:
+        _name: 1 Muharram
+        name:
+          sv: Islamskt nyår
       10 Muharram:
         _name: 10 Muharram
       12 Rabi al-awwal:
