@@ -42,8 +42,12 @@ holidays:
         type: optional
       easter -2:
         _name: easter -2
+        name:
+          sv: Katolsk långfredag
       easter:
         _name: easter
+        name:
+          sv: Katolsk påskdag
         type: observance
       05-01:
         _name: 05-01
@@ -70,7 +74,7 @@ holidays:
         name:
           pt: Nossa Senhora Aparecida
           en: Our Lady of Aparecida
-          sv: Our Lady of Aparecida
+          sv: Vår Fru av Aparecida
       1st sunday in October in even years: false
       1st sunday before 11-01 in even years: false
       11-02:

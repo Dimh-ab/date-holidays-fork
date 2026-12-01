@@ -21,9 +21,13 @@ holidays:
         type: observance
       easter:
         _name: easter
+        name:
+          sv: Katolsk påskdag
         type: public
       easter 1:
         _name: easter 1
+        name:
+          sv: Katolsk annandag påsk
         type: public
       easter 60:
         _name: easter 60
