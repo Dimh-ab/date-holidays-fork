@@ -21,19 +21,10 @@
     "date": "2025-02-16 00:00:00",
     "start": "2025-02-15T21:00:00.000Z",
     "end": "2025-02-16T21:00:00.000Z",
-    "name": "Archbishop Janan Luwum Day",
+    "name": "Archbishop Janani Luwum Day",
     "type": "public",
     "rule": "02-16",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2025-03-05 00:00:00",
-    "start": "2025-03-04T21:00:00.000Z",
-    "end": "2025-03-05T21:00:00.000Z",
-    "name": "Ash Wednesday",
-    "type": "observance",
-    "rule": "easter -46",
-    "_weekday": "Wed"
   },
   {
     "date": "2025-03-08 00:00:00",
@@ -93,7 +84,7 @@
     "date": "2025-06-03 00:00:00",
     "start": "2025-06-02T21:00:00.000Z",
     "end": "2025-06-03T21:00:00.000Z",
-    "name": "Martyr's Day",
+    "name": "Martyrs' Day",
     "type": "public",
     "rule": "06-03",
     "_weekday": "Tue"

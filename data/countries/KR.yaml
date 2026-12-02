@@ -27,7 +27,7 @@ holidays:
       05-05:
         name:
           en: Children's Day
-          sv: Internationella barndagen
+          sv: Barnens dag
           ko: 어린이날
       korean 4-0-8:
         name:
@@ -37,7 +37,7 @@ holidays:
       06-06:
         name:
           en: Memorial Day
-          sv: Memorial Day
+          sv: Sydkoreas Memorial Day
           ko: 현충일
       07-17:
         _name: Constitution Day

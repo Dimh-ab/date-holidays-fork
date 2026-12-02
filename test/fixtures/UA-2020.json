@@ -63,6 +63,15 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2020-05-21 00:00:00",
+    "start": "2020-05-20T21:00:00.000Z",
+    "end": "2020-05-21T21:00:00.000Z",
+    "name": "День вишиванки",
+    "type": "observance",
+    "rule": "3rd thursday in May",
+    "_weekday": "Thu"
+  },
+  {
     "date": "2020-06-07 00:00:00",
     "start": "2020-06-06T21:00:00.000Z",
     "end": "2020-06-07T21:00:00.000Z",
@@ -79,6 +88,15 @@
     "type": "public",
     "rule": "orthodox 49 and if sunday then next monday",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2020-06-24 00:00:00",
+    "start": "2020-06-23T21:00:00.000Z",
+    "end": "2020-06-24T21:00:00.000Z",
+    "name": "Івана Купала",
+    "type": "observance",
+    "rule": "06-24",
+    "_weekday": "Wed"
   },
   {
     "date": "2020-06-28 00:00:00",
@@ -125,6 +143,15 @@
     "type": "public",
     "rule": "10-14 and if saturday, sunday then next monday since 2015 and prior to 2023",
     "_weekday": "Wed"
+  },
+  {
+    "date": "2020-12-06 00:00:00",
+    "start": "2020-12-05T22:00:00.000Z",
+    "end": "2020-12-06T22:00:00.000Z",
+    "name": "День святого Миколая",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Sun"
   },
   {
     "date": "2020-12-25 00:00:00",

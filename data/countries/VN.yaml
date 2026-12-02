@@ -15,16 +15,21 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      1 day before vietnamese 1-0-1:
+        name:
+          en: Vietnamese New Year's Eve
+          sv: Tet (vietnamesisk nyårsafton)
+          vi: Giao thừa Tết Nguyên Đán
       vietnamese 1-0-1:
         name:
           en: Vietnamese New Year
-          sv: Tet
+          sv: Tet (vietnamesisk nyårsdag)
           vi: Tết Nguyên Đán
-      1 day before vietnamese 1-0-1 P5D:
+      vietnamese 1-0-2 P3D:
         name:
           en: Vietnamese New Year Holidays
           sv: Tet
-          vi: Giao thừa Tết Nguyên Đán
+          vi: Tết Nguyên Đán
       vietnamese 3-0-10:
         name:
           en: Hung Kings Commemorations
@@ -71,12 +76,7 @@ holidays:
           vi: Ngày Phụ nữ Việt Nam
         type: observance
       11-20: false
-      12-22:
-        name:
-          en: National Defence Day
-          sv: Nationella försvarsdagen
-          vi: Ngày hội Quốc phòng Toàn dân
-        type: observance
+      12-22: false
       vietnamese 1-0-5: false
       vietnamese 1-0-15:
         name:
@@ -101,7 +101,7 @@ holidays:
       vietnamese 12-0-23:
         name:
           en: Kitchen guardians
-          sv: Zao-Jun
+          sv: Köksgudarnas dag – Táo Quân
           vi: Ông Táo chầu trời
         type: observance
     # regions:

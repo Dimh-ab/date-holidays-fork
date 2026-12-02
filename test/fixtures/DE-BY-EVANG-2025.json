@@ -72,6 +72,15 @@
     "_weekday": "Wed"
   },
   {
+    "date": "2025-03-08 00:00:00",
+    "start": "2025-03-07T23:00:00.000Z",
+    "end": "2025-03-08T23:00:00.000Z",
+    "name": "Internationaler Frauentag",
+    "type": "observance",
+    "rule": "03-08",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2025-04-17 00:00:00",
     "start": "2025-04-16T22:00:00.000Z",
     "end": "2025-04-17T22:00:00.000Z",
@@ -171,12 +180,30 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2025-09-20 00:00:00",
+    "start": "2025-09-19T22:00:00.000Z",
+    "end": "2025-09-20T22:00:00.000Z",
+    "name": "Oktoberfest",
+    "type": "observance",
+    "rule": "saturday after 09-15",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2025-10-03 00:00:00",
     "start": "2025-10-02T22:00:00.000Z",
     "end": "2025-10-03T22:00:00.000Z",
     "name": "Tag der Deutschen Einheit",
     "type": "public",
     "rule": "10-03",
+    "_weekday": "Fri"
+  },
+  {
+    "date": "2025-10-31 00:00:00",
+    "start": "2025-10-30T23:00:00.000Z",
+    "end": "2025-10-31T23:00:00.000Z",
+    "name": "Reformationstag",
+    "type": "observance",
+    "rule": "10-31",
     "_weekday": "Fri"
   },
   {
@@ -225,15 +252,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2025-11-23 00:00:00",
-    "start": "2025-11-22T23:00:00.000Z",
-    "end": "2025-11-23T23:00:00.000Z",
-    "name": "Totensonntag",
-    "type": "observance",
-    "rule": "5th sunday before 12-25",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2025-11-30 00:00:00",
     "start": "2025-11-29T23:00:00.000Z",
     "end": "2025-11-30T23:00:00.000Z",
@@ -241,6 +259,15 @@
     "type": "observance",
     "rule": "4th sunday before 12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2025-12-06 00:00:00",
+    "start": "2025-12-05T23:00:00.000Z",
+    "end": "2025-12-06T23:00:00.000Z",
+    "name": "Sankt Nikolaus",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Sat"
   },
   {
     "date": "2025-12-24 14:00:00",

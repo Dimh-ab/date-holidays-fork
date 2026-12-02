@@ -72,6 +72,15 @@
     "_weekday": "Wed"
   },
   {
+    "date": "2018-03-08 00:00:00",
+    "start": "2018-03-07T23:00:00.000Z",
+    "end": "2018-03-08T23:00:00.000Z",
+    "name": "Internationaler Frauentag",
+    "type": "observance",
+    "rule": "03-08",
+    "_weekday": "Thu"
+  },
+  {
     "date": "2018-03-29 00:00:00",
     "start": "2018-03-28T22:00:00.000Z",
     "end": "2018-03-29T22:00:00.000Z",
@@ -171,12 +180,30 @@
     "_weekday": "Wed"
   },
   {
+    "date": "2018-09-15 00:00:00",
+    "start": "2018-09-14T22:00:00.000Z",
+    "end": "2018-09-15T22:00:00.000Z",
+    "name": "Oktoberfest",
+    "type": "observance",
+    "rule": "saturday after 09-15",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2018-10-03 00:00:00",
     "start": "2018-10-02T22:00:00.000Z",
     "end": "2018-10-03T22:00:00.000Z",
     "name": "Tag der Deutschen Einheit",
     "type": "public",
     "rule": "10-03",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2018-10-31 00:00:00",
+    "start": "2018-10-30T23:00:00.000Z",
+    "end": "2018-10-31T23:00:00.000Z",
+    "name": "Reformationstag",
+    "type": "observance",
+    "rule": "10-31",
     "_weekday": "Wed"
   },
   {
@@ -225,15 +252,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2018-11-25 00:00:00",
-    "start": "2018-11-24T23:00:00.000Z",
-    "end": "2018-11-25T23:00:00.000Z",
-    "name": "Totensonntag",
-    "type": "observance",
-    "rule": "5th sunday before 12-25",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2018-12-02 00:00:00",
     "start": "2018-12-01T23:00:00.000Z",
     "end": "2018-12-02T23:00:00.000Z",
@@ -241,6 +259,15 @@
     "type": "observance",
     "rule": "4th sunday before 12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2018-12-06 00:00:00",
+    "start": "2018-12-05T23:00:00.000Z",
+    "end": "2018-12-06T23:00:00.000Z",
+    "name": "Sankt Nikolaus",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Thu"
   },
   {
     "date": "2018-12-24 14:00:00",

@@ -9,6 +9,15 @@
     "_weekday": "Sun"
   },
   {
+    "date": "2017-01-06 00:00:00",
+    "start": "2017-01-05T23:00:00.000Z",
+    "end": "2017-01-06T23:00:00.000Z",
+    "name": "Heilige Drei Könige",
+    "type": "observance",
+    "rule": "01-06",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2017-02-14 00:00:00",
     "start": "2017-02-13T23:00:00.000Z",
     "end": "2017-02-14T23:00:00.000Z",
@@ -51,6 +60,15 @@
     "name": "Aschermittwoch",
     "type": "observance",
     "rule": "easter -46",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2017-03-08 00:00:00",
+    "start": "2017-03-07T23:00:00.000Z",
+    "end": "2017-03-08T23:00:00.000Z",
+    "name": "Internationaler Frauentag",
+    "type": "observance",
+    "rule": "03-08",
     "_weekday": "Wed"
   },
   {
@@ -135,6 +153,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2017-09-16 00:00:00",
+    "start": "2017-09-15T22:00:00.000Z",
+    "end": "2017-09-16T22:00:00.000Z",
+    "name": "Oktoberfest",
+    "type": "observance",
+    "rule": "saturday after 09-15",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2017-10-03 00:00:00",
     "start": "2017-10-02T22:00:00.000Z",
     "end": "2017-10-03T22:00:00.000Z",
@@ -198,15 +225,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2017-11-26 00:00:00",
-    "start": "2017-11-25T23:00:00.000Z",
-    "end": "2017-11-26T23:00:00.000Z",
-    "name": "Totensonntag",
-    "type": "observance",
-    "rule": "5th sunday before 12-25",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2017-12-03 00:00:00",
     "start": "2017-12-02T23:00:00.000Z",
     "end": "2017-12-03T23:00:00.000Z",
@@ -214,6 +232,15 @@
     "type": "observance",
     "rule": "4th sunday before 12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2017-12-06 00:00:00",
+    "start": "2017-12-05T23:00:00.000Z",
+    "end": "2017-12-06T23:00:00.000Z",
+    "name": "Sankt Nikolaus",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Wed"
   },
   {
     "date": "2017-12-24 00:00:00",

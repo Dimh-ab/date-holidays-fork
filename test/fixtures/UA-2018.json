@@ -64,6 +64,15 @@
     "_weekday": "Tue"
   },
   {
+    "date": "2018-05-17 00:00:00",
+    "start": "2018-05-16T21:00:00.000Z",
+    "end": "2018-05-17T21:00:00.000Z",
+    "name": "День вишиванки",
+    "type": "observance",
+    "rule": "3rd thursday in May",
+    "_weekday": "Thu"
+  },
+  {
     "date": "2018-05-27 00:00:00",
     "start": "2018-05-26T21:00:00.000Z",
     "end": "2018-05-27T21:00:00.000Z",
@@ -80,6 +89,15 @@
     "type": "public",
     "rule": "orthodox 49 and if sunday then next monday",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2018-06-24 00:00:00",
+    "start": "2018-06-23T21:00:00.000Z",
+    "end": "2018-06-24T21:00:00.000Z",
+    "name": "Івана Купала",
+    "type": "observance",
+    "rule": "06-24",
+    "_weekday": "Sun"
   },
   {
     "date": "2018-06-28 00:00:00",
@@ -135,6 +153,15 @@
     "substitute": true,
     "rule": "10-14 and if saturday, sunday then next monday since 2015 and prior to 2023",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2018-12-06 00:00:00",
+    "start": "2018-12-05T22:00:00.000Z",
+    "end": "2018-12-06T22:00:00.000Z",
+    "name": "День святого Миколая",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Thu"
   },
   {
     "date": "2018-12-25 00:00:00",

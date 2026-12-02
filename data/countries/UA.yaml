@@ -42,8 +42,20 @@ holidays:
         name:
           uk: День перемоги над нацизмом у Другій світовій війні
           en: Victory Day
-          sv: Segerdagen 1945
+          sv: Minnes- och segerdagen
         substitute: true
+      3rd thursday in May:
+        name:
+          uk: День вишиванки
+          en: Vyshyvanka Day
+          sv: Vyshyvankadagen
+        type: observance
+      06-24:
+        name:
+          uk: Івана Купала
+          en: Kupala Night
+          sv: Kupalanatten
+        type: observance
       06-28:
         _name: Constitution Day
       substitutes 06-28 if saturday, sunday then next monday:
@@ -76,6 +88,12 @@ holidays:
           en: Defenders of Ukraine Day
           sv: Dagen för Ukrainas försvarare
         substitute: true
+      12-06:
+        _name: 12-06
+        name:
+          uk: День святого Миколая
+          sv: Sankt Nikolausdagen
+        type: observance
       12-25 and if saturday, sunday then next monday since 2017:
         _name: 12-25
     # states:

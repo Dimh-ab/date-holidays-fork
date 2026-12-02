@@ -18,10 +18,7 @@ holidays:
         name:
           en: Nowruz
           sv: Nouruz
-      04-01:
-        name:
-          en: Akitu
-          sv: Akitu
+      04-01: false
       04-23:
         name:
           en: National Sovereignty and Children's Day
@@ -36,7 +33,7 @@ holidays:
       05-19:
         name:
           en: Commemoration of Atatürk, Youth and Sports Day
-          sv: Atatürks minnes-, ungdoms- och sportdagen
+          sv: Atatürks minnesdag samt ungdomens och idrottens dag
           tr: Atatürk'ü Anma Gençlik ve Spor Bayramı
       07-15:
         name:
@@ -51,12 +48,9 @@ holidays:
       10-29:
         name:
           en: Republic Day
-          sv: Republikens dag
+          sv: Republikens dag – Turkiets nationaldag
           tr: Cumhuriyet Bayramı
-      friday after 12-13:
-        name:
-          en: Feast of Ezid
-          sv: Yazid-festen
+      friday after 12-13: false
       1 Shawwal PT90H:
         _name: 1 Shawwal
       10 Dhu al-Hijjah PT114H:

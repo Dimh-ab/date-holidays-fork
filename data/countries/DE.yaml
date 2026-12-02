@@ -13,8 +13,16 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      01-06:
+        _name: 01-06
+        name:
+          sv: De heliga tre konungarnas dag
+        type: observance
       02-14:
         _name: 02-14
+        type: observance
+      03-08:
+        _name: 03-08
         type: observance
       easter -52:
         name:
@@ -59,11 +67,20 @@ holidays:
         type: observance
       easter 50:
         _name: easter 50
+      saturday after 09-15:
+        name:
+          de: Oktoberfest
+          en: Oktoberfest
+          sv: Oktoberfest
+        type: observance
       10-03:
         _name: National Holiday
         name:
           de: Tag der Deutschen Einheit
           sv: Återföreningen av Tyskland
+      10-31:
+        _name: Reformation Day
+        type: observance
       11-01:
         _name: 11-01
         type: observance
@@ -72,6 +89,8 @@ holidays:
         type: observance
       11-11:
         _name: 11-11
+        name:
+          sv: Martins dag
         type: observance
       wednesday before 11-23:
         _name: Buß- und Bettag
@@ -82,11 +101,7 @@ holidays:
           en: Memorial Day
           sv: Folkets sorgedag
         type: observance
-      5th sunday before 12-25:
-        name:
-          de: Totensonntag
-          sv: De dödas söndag
-        type: observance
+      5th sunday before 12-25: false
       4th sunday before 12-25:
         name:
           de: 1. Advent
@@ -95,6 +110,11 @@ holidays:
       3th sunday before 12-25: false
       2nd sunday before 12-25: false
       1st sunday before 12-25: false
+      12-06:
+        _name: 12-06
+        name:
+          sv: Sankt Nicholas dag
+        type: observance
       "12-24 14:00 if sunday then 00:00":
         _name: 12-24
         type: bank

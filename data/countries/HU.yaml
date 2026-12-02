@@ -48,12 +48,7 @@ holidays:
       1st sunday in May:
         _name: Mothers Day
         type: observance
-      05-21:
-        name:
-          en: National Defense Day
-          sv: Den ungerska försvarsdagen
-          hu: Honvédelmi nap
-        type: observance
+      05-21: false
       easter 49:
         _name: easter 49
         type: public
@@ -88,7 +83,7 @@ holidays:
         name:
           hu: 1956-os forradalom
           en: National Day
-          sv: Nationaldag
+          sv: Revolutionens minnesdag
         type: public
       11-01:
         _name: 11-01

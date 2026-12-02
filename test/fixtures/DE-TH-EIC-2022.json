@@ -9,6 +9,15 @@
     "_weekday": "Sat"
   },
   {
+    "date": "2022-01-06 00:00:00",
+    "start": "2022-01-05T23:00:00.000Z",
+    "end": "2022-01-06T23:00:00.000Z",
+    "name": "Heilige Drei Könige",
+    "type": "observance",
+    "rule": "01-06",
+    "_weekday": "Thu"
+  },
+  {
     "date": "2022-02-14 00:00:00",
     "start": "2022-02-13T23:00:00.000Z",
     "end": "2022-02-14T23:00:00.000Z",
@@ -52,6 +61,15 @@
     "type": "observance",
     "rule": "easter -46",
     "_weekday": "Wed"
+  },
+  {
+    "date": "2022-03-08 00:00:00",
+    "start": "2022-03-07T23:00:00.000Z",
+    "end": "2022-03-08T23:00:00.000Z",
+    "name": "Internationaler Frauentag",
+    "type": "observance",
+    "rule": "03-08",
+    "_weekday": "Tue"
   },
   {
     "date": "2022-04-14 00:00:00",
@@ -144,6 +162,15 @@
     "_weekday": "Thu"
   },
   {
+    "date": "2022-09-17 00:00:00",
+    "start": "2022-09-16T22:00:00.000Z",
+    "end": "2022-09-17T22:00:00.000Z",
+    "name": "Oktoberfest",
+    "type": "observance",
+    "rule": "saturday after 09-15",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2022-09-20 00:00:00",
     "start": "2022-09-19T22:00:00.000Z",
     "end": "2022-09-20T22:00:00.000Z",
@@ -216,15 +243,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2022-11-20 00:00:00",
-    "start": "2022-11-19T23:00:00.000Z",
-    "end": "2022-11-20T23:00:00.000Z",
-    "name": "Totensonntag",
-    "type": "observance",
-    "rule": "5th sunday before 12-25",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2022-11-27 00:00:00",
     "start": "2022-11-26T23:00:00.000Z",
     "end": "2022-11-27T23:00:00.000Z",
@@ -232,6 +250,15 @@
     "type": "observance",
     "rule": "4th sunday before 12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2022-12-06 00:00:00",
+    "start": "2022-12-05T23:00:00.000Z",
+    "end": "2022-12-06T23:00:00.000Z",
+    "name": "Sankt Nikolaus",
+    "type": "observance",
+    "rule": "12-06",
+    "_weekday": "Tue"
   },
   {
     "date": "2022-12-24 14:00:00",
