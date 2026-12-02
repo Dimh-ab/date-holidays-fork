@@ -89,7 +89,7 @@ holidays:
         name:
           pt: Dia Nacional de Zumbi e da Consciência Negra
           en: Black Consciousness Day
-          sv: Svarta medvetenhetsdagen
+          sv: Dia da Consciência Negra
         active:
           - from: 2024-01-01
       "12-24 14:00": false
