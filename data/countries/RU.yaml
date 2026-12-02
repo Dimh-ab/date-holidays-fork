@@ -44,7 +44,7 @@ holidays:
         name:
           ru: Старый Новый год
           en: Old New Year
-          sv: Gammalnyår
+          sv: Gammal nyårsdagen
         type: observance
       03-08:
         _name: 03-08
