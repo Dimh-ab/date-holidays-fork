@@ -12,26 +12,33 @@ holidays:
       - Asia/Tehran
     dayoff: "Friday"
     days:
+      # Fire festival on the last Wednesday of the Iranian year
+      wednesday before 1 Farvardin:
+        name:
+          fa: چهارشنبه‌سوری
+          en: Chaharshanbe Suri
+          sv: Chaharshanbe Suri
+        type: observance
       1 Farvardin:
         name:
           fa: نوروز
           en: Nowruz
-          sv: Nouruz
+          sv: Nowruz
       2 Farvardin:
         name:
           fa: نوروز
           en: Nowruz
-          sv: Nouruz
+          sv: Nowruz
       3 Farvardin:
         name:
           fa: نوروز
           en: Nowruz
-          sv: Nouruz
+          sv: Nowruz
       4 Farvardin:
         name:
           fa: نوروز
           en: Nowruz
-          sv: Nouruz
+          sv: Nowruz
       12 Farvardin: false
       13 Farvardin:
         name:
@@ -48,7 +55,7 @@ holidays:
         name:
           fa: انقلاب اسلامی پنجاه و هفت
           en: Anniversary of Islamic Revolution
-          sv: Iranska revolutionen
+          sv: Irans nationaldag – revolutionens årsdag
       29 Esfand: false
       9 Muharram:
         name:
@@ -81,6 +88,11 @@ holidays:
           fa: ولادت حضرت رسول اکرم صلّی الله علیه وآله و سلّم
           en: Birthday of Muhammad Prophet
           sv: Profeten Muhammeds födelsedag
+        # Client feedback: Iran observes it on 20 August in 2027
+        disable:
+          - "2027-08-19"
+        enable:
+          - "2027-08-20"
       3 Jumada al-thani:
         name:
           fa: ﺷﻬﺎدت ﺣﻀﺮت ﻓﺎﻃﻤﻪ زﻫﺮا ﺳﻼم اﷲ ﻋﻠﯿﻬﺎ
@@ -108,11 +120,12 @@ holidays:
           sv: Husayn ibn Ali
       1 Shawwal:
         _name: 1 Shawwal
-      2 Shawwal:
-        name:
-          fa: ﺑﻪ ﻣﻨﺎﺳﺒﺖ ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ
-          en: Holyday for Fetr Eeid
-          sv: Eid al-Fitr
+        # Client feedback: Iran observes it on 10 March in 2027
+        disable:
+          - "2027-03-09"
+        enable:
+          - "2027-03-10"
+      2 Shawwal: false
       25 Shawwal: false
       10 Dhu al-Hijjah:
         _name: 10 Dhu al-Hijjah

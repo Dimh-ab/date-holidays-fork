@@ -135,6 +135,15 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2024-11-20 00:00:00",
+    "start": "2024-11-20T03:00:00.000Z",
+    "end": "2024-11-21T03:00:00.000Z",
+    "name": "Dia Nacional de Zumbi e da Consciência Negra",
+    "type": "public",
+    "rule": "11-20",
+    "_weekday": "Wed"
+  },
+  {
     "date": "2024-12-01 00:00:00",
     "start": "2024-12-01T03:00:00.000Z",
     "end": "2024-12-02T03:00:00.000Z",
@@ -142,6 +151,15 @@
     "type": "public",
     "rule": "11-25 if monday,tuesday,wednesday,thursday,friday,saturday then next sunday",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2024-12-24 00:00:00",
+    "start": "2024-12-24T03:00:00.000Z",
+    "end": "2024-12-25T03:00:00.000Z",
+    "name": "Noite de Natal",
+    "type": "observance",
+    "rule": "12-24",
+    "_weekday": "Tue"
   },
   {
     "date": "2024-12-25 00:00:00",
