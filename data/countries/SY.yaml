@@ -38,7 +38,7 @@ holidays:
         name:
           ar: "عيد الشهداء"
           en: "Martyrs' Day (Lebanon and Syria)"
-          sv: "Martyrenas dag"
+          sv: "Martyrernas dag"
       "1 Muharram":
         _name: 1 Muharram
       "12 Rabi al-awwal":
