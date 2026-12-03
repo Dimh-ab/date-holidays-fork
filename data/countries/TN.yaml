@@ -24,6 +24,17 @@ holidays:
           ar: "عيد الثورة و الشباب"
           en: Fête de la Révolution et de la Jeunesse
           sv: Revolutionens och ungdomens dag
+        active:
+          - to: 2021
+      # @source https://en.wikipedia.org/wiki/Public_holidays_in_Tunisia
+      12-17:
+        name:
+          fr: Fête de la Révolution et de la Jeunesse
+          ar: "عيد الثورة و الشباب"
+          en: Fête de la Révolution et de la Jeunesse
+          sv: Revolutionens och ungdomens dag
+        active:
+          - from: 2021
       03-20:
         name:
           fr: Fête de l'indépendance
