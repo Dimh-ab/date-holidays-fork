@@ -9,24 +9,6 @@
     "_weekday": "Sat"
   },
   {
-    "date": "2022-01-07 00:00:00",
-    "start": "2022-01-06T22:00:00.000Z",
-    "end": "2022-01-07T22:00:00.000Z",
-    "name": "Coptic Christmas",
-    "type": "public",
-    "rule": "julian 12-25",
-    "_weekday": "Fri"
-  },
-  {
-    "date": "2022-04-24 00:00:00",
-    "start": "2022-04-23T22:00:00.000Z",
-    "end": "2022-04-24T22:00:00.000Z",
-    "name": "Coptic Easter",
-    "type": "public",
-    "rule": "orthodox",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2022-05-02 00:00:00 -0600",
     "start": "2022-05-01T16:00:00.000Z",
     "end": "2022-05-05T16:00:00.000Z",
@@ -61,23 +43,5 @@
     "type": "public",
     "rule": "12 Rabi al-awwal",
     "_weekday": "Sat"
-  },
-  {
-    "date": "2022-12-19 00:00:00",
-    "start": "2022-12-18T22:00:00.000Z",
-    "end": "2022-12-19T22:00:00.000Z",
-    "name": "Revolution Day",
-    "type": "public",
-    "rule": "12-19",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2022-12-25 00:00:00",
-    "start": "2022-12-24T22:00:00.000Z",
-    "end": "2022-12-25T22:00:00.000Z",
-    "name": "Christmas Day",
-    "type": "public",
-    "rule": "12-25",
-    "_weekday": "Sun"
   }
 ]
