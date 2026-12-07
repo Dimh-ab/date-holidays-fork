@@ -108,11 +108,20 @@ holidays:
           fa: ﻣﺒﻌﺚ ﺣﻀﺮت رﺳﻮل اﮐﺮم ﺻﻠﯽ اﷲ ﻋﻠﯿﻪ و آﻟﻪ
           en: Mabaas of Muhammad
           sv: Profetens kallelse
-        # Client feedback: Iran observes it on 6 January in 2027
+        # Client feedback: Iran observes it on 6 January in 2027.
+        # 27 Rajab occurs twice in 2027, so both dates are set explicitly below.
         disable:
-          - "2027-01-05"
-        enable:
-          - "2027-01-06"
+          - "2027"
+      "2027-01-06":
+        name:
+          fa: ﻣﺒﻌﺚ ﺣﻀﺮت رﺳﻮل اﮐﺮم ﺻﻠﯽ اﷲ ﻋﻠﯿﻪ و آﻟﻪ
+          en: Mabaas of Muhammad
+          sv: Profetens kallelse
+      "2027-12-25":
+        name:
+          fa: ﻣﺒﻌﺚ ﺣﻀﺮت رﺳﻮل اﮐﺮم ﺻﻠﯽ اﷲ ﻋﻠﯿﻪ و آﻟﻪ
+          en: Mabaas of Muhammad
+          sv: Profetens kallelse
       15 Shaban:
         name:
           fa: وﻻدت ﺣﻀﺮت ﻗﺎﺋﻢ ﻋﺠﻞاﷲ ﺗﻌﺎﻟﯽ ﻓﺮﺟﻪ شریف
