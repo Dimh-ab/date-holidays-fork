@@ -13,6 +13,8 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      easter:
+        _name: easter
       easter 1:
         _name: easter 1
       05-01:
@@ -49,6 +51,8 @@ holidays:
           sv: Stilleståndsdagen
       12-25:
         _name: 12-25
+      12-31:
+        _name: 12-31
     states:
       YT:
         name: "Département et région d'outre-mer Mayotte"

@@ -34,11 +34,7 @@ holidays:
           ar: "اليوم الوطني"
           en: National Day
           sv: Nationaldagen
-      12-10:
-        name:
-          ar: "يوم النصر"
-          en: Victory Day in Iraq
-          sv: Segerdagen i Irak
+      12-10: false
       12-25:
         _name: 12-25
       "1 Muharram":
@@ -59,8 +55,4 @@ holidays:
           en: Eid al-Ghadir
           sv: Id al-Ghadeer
       04-09: false
-      07-14:
-        name:
-          ar: "يوم الجمهورية"
-          en: 14 July Revolution
-          sv: 14 juli-revolutionen
+      07-14: false
