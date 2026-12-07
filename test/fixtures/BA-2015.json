@@ -90,15 +90,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2015-05-02 00:00:00",
-    "start": "2015-05-01T22:00:00.000Z",
-    "end": "2015-05-02T22:00:00.000Z",
-    "name": "Drugi dan Dana rada",
-    "type": "public",
-    "rule": "05-02 and if sunday then next monday",
-    "_weekday": "Sat"
-  },
-  {
     "date": "2015-06-04 00:00:00",
     "start": "2015-06-03T22:00:00.000Z",
     "end": "2015-06-04T22:00:00.000Z",
