@@ -72,12 +72,30 @@
     "_weekday": "Tue"
   },
   {
+    "date": "2021-08-09 00:00:00 -0600",
+    "start": "2021-08-08T15:00:00.000Z",
+    "end": "2021-08-09T15:00:00.000Z",
+    "name": "Islamic New Year",
+    "type": "observance",
+    "rule": "1 Muharram",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2021-08-30 00:00:00",
     "start": "2021-08-29T21:00:00.000Z",
     "end": "2021-08-30T21:00:00.000Z",
     "name": "Zafer Bayramı",
     "type": "public",
     "rule": "08-30",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2021-10-18 00:00:00 -0600",
+    "start": "2021-10-17T15:00:00.000Z",
+    "end": "2021-10-18T15:00:00.000Z",
+    "name": "Birthday of Muhammad (Mawlid)",
+    "type": "observance",
+    "rule": "12 Rabi al-awwal",
     "_weekday": "Mon"
   },
   {

@@ -45,6 +45,12 @@ holidays:
       12-31:
         _name: 12-31
         type: observance
+      easter -21:
+        _name: Mothers Day
+        type: observance
+      3rd sunday in June:
+        _name: Fathers Day
+        type: observance
       easter -2:
         _name: easter -2
       easter:

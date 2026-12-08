@@ -77,7 +77,7 @@ holidays:
       chinese 08-0-15: # 15th day of 8th lunar month
         name:
           en: Mid-Autumn Festival
-          sv: Midhöstfesten
+          sv: Månfesten (Midhöstfesten)
           zh: 中秋节
       chinese 09-0-09: # 9th day of 9th lunar month
         name:
@@ -141,13 +141,13 @@ holidays:
       "2021-09-19":
         name:
           en: Mid-Autumn Festival
-          sv: Midhöstfesten
+          sv: Månfesten (Midhöstfesten)
           zh: 中秋节
         note: Work on Sat September 18.
       "2021-09-20":
         name:
           en: Mid-Autumn Festival
-          sv: Midhöstfesten
+          sv: Månfesten (Midhöstfesten)
           zh: 中秋节
       "2021-10-04":
         name:

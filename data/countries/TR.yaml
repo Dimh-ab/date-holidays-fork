@@ -51,6 +51,12 @@ holidays:
           sv: Republikens dag – Turkiets nationaldag
           tr: Cumhuriyet Bayramı
       friday after 12-13: false
+      1 Muharram:
+        _name: 1 Muharram
+        type: observance
+      12 Rabi al-awwal:
+        _name: 12 Rabi al-awwal
+        type: observance
       1 Shawwal PT90H:
         _name: 1 Shawwal
       10 Dhu al-Hijjah PT114H:

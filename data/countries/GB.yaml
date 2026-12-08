@@ -472,10 +472,7 @@ holidays:
           substitutes 01-01 if sunday then next tuesday:
             substitute: true
             _name: 01-01
-          01-02:
-            name:
-              en: January 2nd
-              sv: 2 januari
+          01-02: false
           substitutes 01-02 if saturday then next monday: false
           substitutes 01-02 if sunday then next monday: false
           easter 1:
@@ -483,7 +480,7 @@ holidays:
           1st monday in August:
             name:
               en: Summer bank holiday
-              sv: Summer bank holiday
+              sv: Summer bank holiday (Skottland)
           11-30:
             name:
               en: St Andrew’s Day

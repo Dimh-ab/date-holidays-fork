@@ -26,15 +26,15 @@ holidays:
       orthodox -2:
         _name: easter -2
         name:
-          sv: Rumänsk-ortodoxa långfredagen
+          sv: Rumänsk-ortodox Långfredag
       orthodox:
         _name: easter
         name:
-          sv: Rumänsk-ortodoxa påskdagen
+          sv: Rumänsk-ortodox Påskdagen
       orthodox 1:
         _name: easter 1
         name:
-          sv: Rumänsk-ortodoxa annandag påsk
+          sv: Rumänsk-ortodox Annandag påsk
       05-01:
         _name: 05-01
       orthodox 39: false
@@ -78,8 +78,8 @@ holidays:
       12-25:
         _name: 12-25
         name:
-          sv: Rumänsk-ortodoxa juldagen
+          sv: Rumänsk-ortodox Juldag
       12-26:
         _name: 12-26
         name:
-          sv: Rumänsk-ortodoxa annandag jul
+          sv: Rumänsk-ortodox Annandag jul

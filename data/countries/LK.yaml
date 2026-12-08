@@ -15,16 +15,7 @@ holidays:
     zones:
       - Asia/Colombo
     days:
-      01-13:
-        name:
-          en: "Duruthu Full Moon Poya Day"
-          sv: "Duruthu Full Moon Poya Day"
-        disable:
-          - "2026-01-13"
-          - "2027-01-13"
-        enable:
-          - "2026-01-03"
-          - "2027-01-22"
+      01-13: false
       01-14:
         name:
           en: "Pongal (festival)"
@@ -47,6 +38,10 @@ holidays:
         name:
           en: "Maha Shivaratri"
           sv: "Maha Shivaratri"
+        disable:
+          - "2027-02-26"
+        enable:
+          - "2027-03-06"
       03-13:
         name:
           en: "Medin Full Moon Poya Day"
@@ -133,6 +128,10 @@ holidays:
           - "2027-08-16"
       09-05:
         _name: 12 Rabi al-awwal
+        disable:
+          - "2027-09-05"
+        enable:
+          - "2027-08-15"
       09-07:
         name:
           en: "Binara Full Moon Poya Day"
@@ -155,6 +154,10 @@ holidays:
           - "2027-10-15"
       10-20:
         _name: Deepavali
+        disable:
+          - "2027-10-20"
+        enable:
+          - "2027-10-28"
       11-05:
         name:
           en: "Il Full Moon Poya Day"

@@ -35,6 +35,22 @@ holidays:
         _name: easter
       easter 1:
         _name: easter 1
+      julian 12-25:
+        _name: julian 12-25
+        name:
+          sv: Ortodox juldag
+        type: observance
+      orthodox -2:
+        _name: orthodox -2
+        name:
+          sv: Ortodox långfredag
+        type: observance
+      orthodox:
+        _name: orthodox
+        type: observance
+      orthodox 1:
+        _name: orthodox 1
+        type: observance
       04-27:
         name:
           sl: Dan upora proti okupatorju

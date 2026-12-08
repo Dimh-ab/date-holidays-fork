@@ -9,6 +9,15 @@
     "_weekday": "Sat"
   },
   {
+    "date": "2022-03-27 00:00:00",
+    "start": "2022-03-26T23:00:00.000Z",
+    "end": "2022-03-27T23:00:00.000Z",
+    "name": "Mother's Day",
+    "type": "observance",
+    "rule": "easter -21",
+    "_weekday": "Sun"
+  },
+  {
     "date": "2022-04-15 00:00:00",
     "start": "2022-04-14T23:00:00.000Z",
     "end": "2022-04-15T23:00:00.000Z",
@@ -69,6 +78,15 @@
     "name": "Democracy Day",
     "type": "public",
     "rule": "06-12 since 2018",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2022-06-19 00:00:00",
+    "start": "2022-06-18T23:00:00.000Z",
+    "end": "2022-06-19T23:00:00.000Z",
+    "name": "Father's Day",
+    "type": "observance",
+    "rule": "3rd sunday in June",
     "_weekday": "Sun"
   },
   {
