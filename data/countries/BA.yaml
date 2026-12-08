@@ -29,6 +29,11 @@ holidays:
         _name: 05-01
         substitute: true
       05-02 and if sunday then next monday: false
+      05-02:
+        name:
+          en: 2nd day of the Labour Day
+          sv: Andra dagen av arbetarnas dag
+          bs: Drugi dan Dana rada
       # Catholic
       # note: public holiday in counties and municipalities in which Croats are majority
       01-06:

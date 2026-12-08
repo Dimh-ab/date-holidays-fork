@@ -19,23 +19,23 @@ holidays:
         _name: 12-25
         name:
           be: Каляды праваслаўныя
-          sv: MANUAL OPERATION REQUIRED
+          sv: Ortodox juldag
       easter:
         _name: easter
         name:
           be: Вялiкдзень каталiцкi
-          sv: MANUAL OPERATION REQUIRED
+          sv: Katolsk påskdag
         type: observance
       orthodox:
         name:
           en: Orthodox Easter
-          sv: Påsk
+          sv: Ortodox påskdag
           be: Вялiкдзень праваслаўны
         type: observance
       orthodox +9:
         name:
           en: Commemoration Day
-          sv: MANUAL OPERATION REQUIRED
+          sv: Radunitsa
           be: Радунiца
       03-08:
         _name: 03-08
@@ -59,7 +59,7 @@ holidays:
         _name: 12-25
         name:
           be: Каляды каталiцкiя
-          sv: Juldagen
+          sv: Katolsk juldag
     # states:
     # BR:
     #   name: Brest

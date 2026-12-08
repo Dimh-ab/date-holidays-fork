@@ -18,14 +18,9 @@ holidays:
       orthodox -48:
         name:
           el: Καθαρά Δευτέρα
-          en: Ash Sunday
-          sv: MANUAL OPERATION REQUIRED
-        type: observance
-      orthodox -47:
-        name:
-          el: Καθαρά Δευτέρα
           en: Clean Monday
-          sv: MANUAL OPERATION REQUIRED
+          sv: Rena måndagen
+      orthodox -47: false
       03-25:
         name:
           el: Ευαγγελισμός, Εθνική Εορτή
