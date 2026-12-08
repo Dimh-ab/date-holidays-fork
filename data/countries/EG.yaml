@@ -12,11 +12,7 @@ holidays:
       - Africa/Cairo
     dayoff: saturday
     days:
-      01-25 since 2011:
-        name:
-          ar: "عيد ثورة 25 يناير"
-          en: 2011 Egyptian revolution
-          sv: Nationella polisdagen
+      01-25 since 2011: false
       01-25: false
       04-25:
         name:
@@ -37,6 +33,14 @@ holidays:
           ar: "عيد القوات المسلحة"
           en: Armed Forces Day
           sv: Försvarsmaktens dag
+      orthodox -2:
+        name:
+          en: Coptic Good Friday
+          sv: Koptisk långfredag
+      orthodox:
+        name:
+          en: Coptic Easter
+          sv: Koptisk påskdag
       orthodox 1:
         name:
           ar: "شم النسيم"

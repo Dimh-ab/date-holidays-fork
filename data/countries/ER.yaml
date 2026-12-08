@@ -24,11 +24,7 @@ holidays:
           sv: Timkat
       01-06 in non-leap years: false
       01-07 in leap years: false
-      02-10:
-        name:
-          ti: ፈንቅል
-          en: Second Battle of Massawa
-          sv: Second Battle of Massawa
+      02-10: false
       03-08:
         _name: 03-08
       orthodox -2:

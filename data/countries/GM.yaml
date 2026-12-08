@@ -16,7 +16,8 @@ holidays:
         _name: Independence Day
       easter -2:
         _name: easter -2
-      easter: false
+      easter:
+        _name: easter
       easter 1:
         _name: easter 1
       05-01:

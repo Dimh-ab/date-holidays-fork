@@ -28,12 +28,7 @@ holidays:
       02-02:
         type: observance
         _name: Constitution Day
-      chinese 01-0-15:
-        type: observance
-        name:
-          en: Lantern Festival
-          sv: Lantern Festival
-          fil: Piyesta ng mga Parol Tsino
+      chinese 01-0-15: false
       02-25:
         name:
           en: EDSA Revolution Anniversary
@@ -91,12 +86,7 @@ holidays:
           en: José Rizal's birthday
           sv: José Rizal
           fil: Araw ng Kapanganakan ni José Rizal
-      07-27:
-        type: observance
-        name:
-          en: Iglesia ni Cristo Day
-          sv: Iglesia ni Cristo
-          fil: Araw ng Iglesia ni Cristo
+      07-27: false
       08-21:
         name:
           en: Ninoy Aquino Day

@@ -36,15 +36,6 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2016-02-22 00:00:00",
-    "start": "2016-02-21T16:00:00.000Z",
-    "end": "2016-02-22T16:00:00.000Z",
-    "name": "Lantern Festival",
-    "type": "observance",
-    "rule": "chinese 01-0-15",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2016-02-25 00:00:00",
     "start": "2016-02-24T16:00:00.000Z",
     "end": "2016-02-25T16:00:00.000Z",
@@ -143,15 +134,6 @@
     "name": "End of Ramadan (Eid al-Fitr)",
     "type": "public",
     "rule": "1 Shawwal",
-    "_weekday": "Wed"
-  },
-  {
-    "date": "2016-07-27 00:00:00",
-    "start": "2016-07-26T16:00:00.000Z",
-    "end": "2016-07-27T16:00:00.000Z",
-    "name": "Iglesia ni Cristo Day",
-    "type": "observance",
-    "rule": "07-27",
     "_weekday": "Wed"
   },
   {

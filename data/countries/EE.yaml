@@ -73,12 +73,7 @@ holidays:
           et: taasiseseisvumispäev
           en: Day of Restoration of Independence
           sv: Dagen för återställandet av självständigheten
-      08-23:
-        name:
-          et: kommunismi ja natsismi ohvrite mälestuspäev
-          en: European Day of Remembrance for Victims of Stalinism and Nazism
-          sv: Europeisk minnesdag för stalinismens och nazismens offer
-        type: observance
+      08-23: false
       2nd sunday in September:
         name:
           et: vanavanemate päev

@@ -18,7 +18,7 @@ holidays:
         _name: 01-01
         name:
           en: New Year
-          sv: Nyår
+          sv: Nyårsdagen
         substitute: true
       01-02 and if saturday, sunday then next monday: false
       julian 12-25 and if saturday, sunday then next monday prior to 2023:
@@ -28,8 +28,16 @@ holidays:
         _name: 03-08
       orthodox:
         _name: orthodox
-      orthodox 49 and if sunday then next monday:
+      orthodox 49:
         _name: easter 49
+        name:
+          en: Orthodox Pentecost
+          sv: Ortodox pingstdag
+      orthodox 50:
+        _name: easter 50
+        name:
+          en: Orthodox Whit Monday
+          sv: Ortodox annandag pingst
         disable:
           - 2026-06-01
       05-01 and if saturday, sunday then next tuesday:

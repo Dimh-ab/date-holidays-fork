@@ -53,11 +53,7 @@ holidays:
           es: Fiestas Patrias
           en: National Holiday
           sv: Chiles nationaldagar
-      09-17 on friday, monday since 2017:
-        name:
-          en: National holiday
-          sv: Ytterligare helgdag för nationaldagarna
-          es: Feriado Adicional Fiestas Patrias
+      09-17 on friday, monday since 2017: false
       09-18:
         name:
           en: National holiday

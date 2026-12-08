@@ -30,15 +30,15 @@ holidays:
       orthodox -2:
         _name: easter -2
         name:
-          sv: Grekisk-ortodoxa långfredagen
+          sv: Grekisk-ortodox Långfredag
       orthodox:
         _name: easter
         name:
-          sv: Grekisk-ortodoxa påskdagen
+          sv: Grekisk-ortodox Påskdag
       orthodox 1:
         _name: easter 1
         name:
-          sv: Grekisk-ortodoxa annandag påsk
+          sv: Grekisk-ortodox Annandag påsk
       05-01:
         _name: 05-01
       orthodox 49:
@@ -59,8 +59,8 @@ holidays:
       12-25:
         _name: 12-25
         name:
-          sv: Grekisk-ortodoxa juldagen
+          sv: Grekisk-ortodox Juldag
       12-26:
         _name: 12-26
         name:
-          sv: Grekisk-ortodoxa annandag jul
+          sv: Grekisk-ortodox Annandag jul
