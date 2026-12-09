@@ -87,12 +87,7 @@ holidays:
           ru: День народного единства
           en: Unity Day
           sv: Folkets enighets dag
-      11-07:
-        name:
-          ru: День Октябрьской революции
-          en: October Revolution
-          sv: Oktoberrevolutionen
-        type: observance
+      11-07: false
       sunday before 12-01:
         _name: Mothers Day
         type: observance
