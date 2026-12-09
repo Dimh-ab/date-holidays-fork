@@ -42,9 +42,7 @@ holidays:
       easter -46:
         _name: easter -46
         type: observance
-      easter -3:
-        _name: easter -3
-        type: observance
+      easter -3: false
       easter -2:
         _name: easter -2
       easter:
