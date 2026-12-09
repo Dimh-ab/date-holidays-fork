@@ -40,12 +40,9 @@ holidays:
           sv: Ortodox annandag pingst
         disable:
           - 2026-06-01
-      05-01 and if saturday, sunday then next tuesday:
+      05-01:
         _name: 05-01
-        substitute: true
-      05-02 and if saturday, sunday then next monday prior to 2018:
-        _name: 05-01
-        substitute: true
+      05-02 and if saturday, sunday then next monday prior to 2018: false
       05-08:
         name:
           uk: День перемоги над нацизмом у Другій світовій війні
