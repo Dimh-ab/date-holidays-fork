@@ -108,23 +108,13 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2025-10-19 00:00:00",
-    "start": "2025-10-18T22:00:00.000Z",
-    "end": "2025-10-19T22:00:00.000Z",
+    "date": "2025-09-05 00:00:00",
+    "start": "2025-09-04T22:00:00.000Z",
+    "end": "2025-09-05T22:00:00.000Z",
     "name": "Dita e Nënë Terezës",
     "type": "public",
-    "rule": "10-19 and if sunday then next monday",
-    "_weekday": "Sun"
-  },
-  {
-    "date": "2025-10-20 00:00:00",
-    "start": "2025-10-19T22:00:00.000Z",
-    "end": "2025-10-20T22:00:00.000Z",
-    "name": "Dita e Nënë Terezës (ditë zëvendësuese)",
-    "type": "public",
-    "substitute": true,
-    "rule": "10-19 and if sunday then next monday",
-    "_weekday": "Mon"
+    "rule": "09-05 and if sunday then next monday",
+    "_weekday": "Fri"
   },
   {
     "date": "2025-11-22 00:00:00",

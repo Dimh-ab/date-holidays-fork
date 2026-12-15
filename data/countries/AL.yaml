@@ -61,7 +61,7 @@ holidays:
           en: Children's Day
           sv: Internationella barndagen
         type: observance
-      10-19 and if sunday then next monday:
+      09-05 and if sunday then next monday:
         name:
           sq: Dita e Nënë Terezës
           en: Mother Teresa Day

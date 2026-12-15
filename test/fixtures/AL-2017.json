@@ -118,13 +118,13 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2017-10-19 00:00:00",
-    "start": "2017-10-18T22:00:00.000Z",
-    "end": "2017-10-19T22:00:00.000Z",
+    "date": "2017-09-05 00:00:00",
+    "start": "2017-09-04T22:00:00.000Z",
+    "end": "2017-09-05T22:00:00.000Z",
     "name": "Dita e Nënë Terezës",
     "type": "public",
-    "rule": "10-19 and if sunday then next monday",
-    "_weekday": "Thu"
+    "rule": "09-05 and if sunday then next monday",
+    "_weekday": "Tue"
   },
   {
     "date": "2017-11-22 00:00:00",
