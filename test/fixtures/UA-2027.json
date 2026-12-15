@@ -23,7 +23,7 @@
     "end": "2027-05-01T21:00:00.000Z",
     "name": "День міжнародної солідарності трудящих",
     "type": "public",
-    "rule": "05-01 and if saturday, sunday then next tuesday",
+    "rule": "05-01",
     "_weekday": "Sat"
   },
   {
@@ -34,16 +34,6 @@
     "type": "public",
     "rule": "orthodox",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2027-05-04 00:00:00",
-    "start": "2027-05-03T21:00:00.000Z",
-    "end": "2027-05-04T21:00:00.000Z",
-    "name": "День міжнародної солідарності трудящих (замінити день)",
-    "type": "public",
-    "substitute": true,
-    "rule": "05-01 and if saturday, sunday then next tuesday",
-    "_weekday": "Tue"
   },
   {
     "date": "2027-05-08 00:00:00",

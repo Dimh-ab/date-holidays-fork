@@ -41,7 +41,7 @@
     "end": "2019-05-01T21:00:00.000Z",
     "name": "День міжнародної солідарності трудящих",
     "type": "public",
-    "rule": "05-01 and if saturday, sunday then next tuesday",
+    "rule": "05-01",
     "_weekday": "Wed"
   },
   {

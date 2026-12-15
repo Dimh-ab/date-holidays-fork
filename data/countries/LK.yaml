@@ -45,7 +45,7 @@ holidays:
       03-13:
         name:
           en: "Medin Full Moon Poya Day"
-          sv: "Medin Full Moon Poya Day"
+          sv: "Medin Poya – buddhistisk fullmånehögtid"
         disable:
           - "2026-03-13"
           - "2027-03-13"
