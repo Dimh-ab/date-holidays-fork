@@ -61,12 +61,11 @@ holidays:
           en: Children's Day
           sv: Internationella barndagen
         type: observance
-      09-05 and if sunday then next monday:
+      09-05:
         name:
           sq: Dita e Nënë Terezës
           en: Mother Teresa Day
           sv: Mother Teresa Day
-        substitute: true
         active:
           - from: 2004
       11-22:
